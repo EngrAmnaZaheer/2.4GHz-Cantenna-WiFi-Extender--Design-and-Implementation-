@@ -1,4 +1,4 @@
-# 2.4 GHz Aluminum Can Wi-Fi Cantenna — Design Calculations
+# 2.4/2.45 GHz Aluminum Can Wi-Fi Cantenna — Design Calculations
 
 **Author:** Engr. Amna Zaheer  
 **Nominal design frequency:** 2450 MHz  
@@ -318,8 +318,6 @@ Here, $f_L$ is the lower -10 dB cutoff frequency and $f_H$ is the upper -10 dB c
 ## 11. Engineering limitations
 
 - The calculations assume a perfectly circular, uniform, air-filled waveguide. A real aluminum can, its seams, coating, open aperture, connector, and feed probe perturb the electromagnetic fields.
-- The 30.59 mm quarter-wave value is only an initial probe-length estimate. It is not a guaranteed optimum.
-- The 54.91 mm quarter-guide-wavelength value is not a prescribed feed position.
 - The calculated cutoff frequencies describe ideal waveguide mode propagation; they do not predict the antenna's S11, gain, efficiency, or radiation pattern.
 - Final performance must be established using measured VNA data and, where available, full-wave electromagnetic simulation and radiation-pattern testing.
 
