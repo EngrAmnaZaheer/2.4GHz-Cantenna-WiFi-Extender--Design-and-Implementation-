@@ -310,10 +310,6 @@ $$
 
 Therefore, the complete FBW calculation is:
 
-$$
-\mathrm{FBW}(\%) = \frac{f_H-f_L}{(f_H+f_L)/2} \times 100
-$$
-
 Here, $f_L$ is the lower -10 dB cutoff frequency and $f_H$ is the upper -10 dB cutoff frequency, read from the measured or simulated S11 curve. Use the actual VNA or simulation trace to determine these two frequencies. A numerical FBW cannot be calculated unless both $f_L$ and $f_H$ are known; it cannot be established from the can dimensions or cutoff-frequency calculation alone.
 
 ## 10. Measurement and interpretation notes
