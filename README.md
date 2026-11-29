@@ -178,10 +178,6 @@ $$
 \frac{P_{reflected}}{P_{incident}} = |\Gamma|^2 = 10^{S_{11,dB}/10}
 $$
 
-$$
-P_{reflected}(\%) = 100 \times 10^{S_{11,dB}/10}
-$$
-
 Return loss is commonly expressed as a positive quantity:
 
 $$
@@ -197,13 +193,6 @@ For a commonly used -10 dB impedance-bandwidth criterion, identify the lower and
 $$
 BW = f_H - f_L
 $$
-
-The fractional bandwidth, using the arithmetic centre frequency, is:
-
-$$
-FBW(\%) = \frac{f_H-f_L}{(f_H+f_L)/2} \times 100
-$$
-
 Antenna bandwidth should be reported only from the measured or simulated frequency sweep. Do not infer it from the can dimensions alone.
 
 ## 5. Design interpretation and limitations
