@@ -255,11 +255,8 @@ $$
 \frac{P_{\mathrm{reflected}}}{P_{\mathrm{incident}}} = |\Gamma|^2 = 10^{S_{11,\mathrm{dB}}/10}
 $$
 
-The reflected power as a percentage of incident power is:
-
-$$
-P_{\text{reflected}}(\%) = 100 \times 10^{S_{11,\mathrm{dB}}/10}
-$$
+The reflected power as a percentage of incident power is: 
+                                           100 x $$ 10^{S_{11,\mathrm{dB}}/10} $$
 
 Here, $P_{\mathrm{reflected}}$ is the reflected power and $P_{\mathrm{incident}}$ is the power delivered toward the antenna.
 
