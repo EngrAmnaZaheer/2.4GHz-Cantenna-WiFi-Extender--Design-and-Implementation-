@@ -1,4 +1,4 @@
-# 2.4 GHz Aluminum Can Wi-Fi Cantenna
+# 2.4/2.45 GHz Aluminum Can Wi-Fi Cantenna
 
 Design, calculation, fabrication, and VNA-based testing of a cylindrical aluminum-can antenna for the 2.4 GHz Wi-Fi band.
 
