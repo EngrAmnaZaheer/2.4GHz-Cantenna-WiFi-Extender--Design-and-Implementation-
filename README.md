@@ -190,9 +190,8 @@ For example, an $S_{11}$ of -10 dB corresponds to $|\Gamma| \approx 0.316$, abou
 
 For a commonly used -10 dB impedance-bandwidth criterion, identify the lower and upper frequencies where the measured $S_{11}$ trace crosses -10 dB:
 
-$$
 BW = f_H - f_L
-$$
+
 Antenna bandwidth should be reported only from the measured or simulated frequency sweep. Do not infer it from the can dimensions alone.
 
 ## 5. Design interpretation and limitations
