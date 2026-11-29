@@ -258,7 +258,7 @@ $$
 The reflected power as a percentage of incident power is:
 
 $$
-P_{\mathrm{reflected}}(\%) = 100 \times 10^{S_{11,\mathrm{dB}}/10}
+P_{reflected}(\%) = 100 \times 10^{S_{11,dB}/10}
 $$
 
 Here, $P_{\mathrm{reflected}}$ is the reflected power and $P_{\mathrm{incident}}$ is the power delivered toward the antenna.
@@ -279,10 +279,6 @@ $$
 
 $$
 VSWR = \frac{1+0.3162}{1-0.3162} \approx 1.92
-$$
-
-$$
-P_{\mathrm{reflected}}(\%) = 100 \times 10^{-10/10} = 10\%
 $$
 
 Therefore, an S11 value of -10 dB corresponds to approximately 10% reflected power and a VSWR of 1.92. A more negative S11 indicates a smaller reflected-power fraction at that frequency. S11 alone does not establish antenna gain, radiation efficiency, or radiation-pattern quality.
