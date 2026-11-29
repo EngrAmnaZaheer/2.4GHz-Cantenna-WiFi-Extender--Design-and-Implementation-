@@ -258,7 +258,7 @@ $$
 The reflected power as a percentage of incident power is:
 
 $$
-P_{\text{reflected}}(\%) = 100 \times 10^{S_{11,\text{dB}}/10}
+P_{\text{reflected}}(\%) = 100 \times 10^{S_{11,\mathrm{dB}}/10}
 $$
 
 Here, $P_{\mathrm{reflected}}$ is the reflected power and $P_{\mathrm{incident}}$ is the power delivered toward the antenna.
