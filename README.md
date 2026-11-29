@@ -13,14 +13,14 @@ The intended operating range is **2400–2483.5 MHz**, with a nominal calculatio
 | Parameter | Value |
 |---|---:|
 | Can material | Aluminum |
-| Can internal diameter (assumed) | 3.4 in (86.36 mm) |
+| Can internal diameter | 3.4 in (86.36 mm) |
 | Can length | 4.5 in (114.30 mm) |
 | Feed | Copper probe connected to connector centre pin |
 | Connector | Four-hole panel-mount RF connector |
 | Nominal design frequency | 2450 MHz |
 | Intended band | 2400–2483.5 MHz |
 
-**Important:** The calculations assume 3.4 inches is the *internal* can diameter. If this is the outside diameter, measure the internal diameter and recalculate. Record the copper probe diameter, connector type, wall thickness, and exact feed geometry before treating the design as reproducible.
+**Important:** The calculations 3.4 inches is the *internal* can diameter. If this is the outside diameter, measure the internal diameter and recalculate. Record the copper probe diameter, connector type, wall thickness, and exact feed geometry before treating the design as reproducible.
 
 ## 3. Design calculations and formulas
 
@@ -208,8 +208,6 @@ Antenna bandwidth should be reported only from the measured or simulated frequen
 
 ## 5. Design interpretation and limitations
 
-- The calculated $\lambda_0/4 \approx 30.6\;\text{mm}$ is a starting probe-length estimate, not a guaranteed optimum.
-- The calculated $\lambda_g/4 \approx 54.91\;\text{mm}$ is a waveguide reference quantity, not a prescribed feed position.
 - The actual input match depends on probe diameter and length, connector construction, can dimensions, wall thickness, material/coating, and nearby objects.
 - A good $S_{11}$ value does not prove high gain, high efficiency, or a useful radiation pattern. Those require additional measurements or simulation.
 
@@ -253,21 +251,7 @@ Antenna bandwidth should be reported only from the measured or simulated frequen
 
 These are engineering goals only. Do not publish them as measured results until supported by VNA data.
 
-## 9. Run the calculator
-
-Requires Python 3.8+ and no third-party packages.
-
-```bash
-python calculations/cantenna_calculator.py
-```
-
-Override the defaults:
-
-```bash
-python calculations/cantenna_calculator.py --diameter-in 3.4 --length-in 4.5 --frequency-mhz 2450
-```
-
-## 10. Information to add for a reproducible design
+## 9. Information to add for a reproducible design
 
 - Actual internal can diameter
 - Copper probe diameter and exposed length
@@ -277,7 +261,7 @@ python calculations/cantenna_calculator.py --diameter-in 3.4 --length-in 4.5 --f
 - Measured $S_{11}$ sweep and `.s1p` file
 - Photographs of the assembled feed and antenna
 
-## 11. Safety and regulatory note
+## 10. Safety and regulatory note
 
 This is a receive/transmit antenna project. Use only equipment and transmit power permitted by local radio regulations. Do not connect the antenna to a transmitter until the feed and connector are inspected and the system is operated within applicable rules.
 
