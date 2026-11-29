@@ -202,8 +202,8 @@ The 0.75$\lambda_g$ value is not a required can length; it is included as a refe
 
 | Quantity | Calculation | Result |
 |---|---|---:|
-| Internal diameter (assumed) | $3.4 \times 25.4$ | 86.36 mm |
-| Can length | $4.5 \times 25.4$ | 114.30 mm |
+| Internal diameter (assumed) | $3.4 in \times 25.4$ | 86.36 mm |
+| Can length | $4.5 in \times 25.4$ | 114.30 mm |
 | Free-space wavelength | $c/f$ | 122.36 mm |
 | Quarter free-space wavelength | $\lambda_0/4$ | 30.59 mm |
 | TE$_{11}$ cutoff frequency | $1.8412c/(\pi D)$ | 2034.5 MHz |
